@@ -1,4 +1,0 @@
-Activar entorno venv311 en la terminal de vs code:
-
-C:\Users\Usuario\venv311\Scripts\Activate.ps1
-
